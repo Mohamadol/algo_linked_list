@@ -1,0 +1,55 @@
+# Build directories
+/build/
+build*/
+cmake-build-*/
+
+# CMake junk
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+CTestTestfile.cmake
+_install/
+install_manifest.txt
+Makefile
+cmake_install.cmake
+
+# Compiled objects / libs / bins
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.pch
+*.pdb
+
+# Logs / caches
+*.log
+*.cache
+*.tmp
+
+# Tooling
+.cache/
+.clangd/
+.clang-tidy
+.clang-format
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment to ignore compile_commands.json if you don’t use LSP tools
+# compile_commands.json
